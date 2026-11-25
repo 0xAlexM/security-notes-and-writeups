@@ -1,0 +1,92 @@
+# ==========================================
+# OPSEC, Credentials & Private Lab Notes
+# ==========================================
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.ovpn
+*secret*
+*recovery-codes*
+private/
+active-machines/
+notes-private/
+
+# ==========================================
+# Network Captures & Memory Dumps
+# ==========================================
+*.pcap
+*.pcapng
+*.cap
+*.dmp
+*.hdmp
+core
+core.*
+
+# ==========================================
+# Reverse Engineering & Debugger Artifacts
+# ==========================================
+# Ghidra projects
+*.gpr
+*.rep/
+*.bak
+
+# IDA / Binary Ninja
+*.idb
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.bndb
+
+# GDB / Pwndbg / GEF
+.gdb_history
+peda-session-*.txt
+
+# ==========================================
+# Compiled C / C++ / C# Binaries & Build Files
+# (Keep source code in Git; ignore local builds & challenge binaries)
+# ==========================================
+*.exe
+*.dll
+*.so
+*.dylib
+*.elf
+*.out
+*.bin
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+build/
+cmake-build-*/
+out/
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# ==========================================
+# Editors & OS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
