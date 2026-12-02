@@ -10,7 +10,7 @@ Hands-on technical write-ups, solver scripts, and Purple Team engineering notes 
 
 | Directory | Contents |
 | :--- | :--- |
-| [`01-reverse-engineering/`](./01-reverse-engineering/) | `x86-64` assembly breakdowns, static/dynamic binary analysis in Ghidra & GDB, and Python keygen/solver scripts. |
+| [`01-reverse-engineering/`](./01-reverse-engineering/) | `x86-64` assembly breakdowns, static/dynamic binary analysis in Ghidra & GDB, and Python keygen/solver scripts.<br>• [x86-64 C++ to Assembly Reference Guide (System V AMD64)](./01-reverse-engineering/x86-64-cpp-to-assembly-reference.md) |
 | [`02-web-security/`](./02-web-security/) | Web vulnerability mechanics, custom Python exploit scripts, secure code fixes, and server-log detection patterns. |
 | [`03-red-team-and-tools/`](./03-red-team-and-tools/) | Retired lab machine write-ups, enumeration workflows, and standalone C++/Python recon utilities. |
 | [`04-purple-team-and-detection/`](./04-purple-team-and-detection/) | Attack-and-detect lab cycles, PCAP/malware analysis write-ups, and custom SIEM/EDR detection rules. |
