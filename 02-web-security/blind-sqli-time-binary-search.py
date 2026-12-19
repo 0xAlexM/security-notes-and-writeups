@@ -8,8 +8,6 @@ password = ""
 
 ok = False
 
-letters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
-
 session = requests.Session()
 
 cookies = {
